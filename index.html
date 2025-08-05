@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="input-form-section" class="section">
+            <h1>Countdown Timer</h1>
+           
+
+            <div class="input-group">
+                <label for="event-name">Event Name:</label>
+                <input type="text" id="event-name" placeholder="e.g., My Birthday">
+            </div>
+
+            <div class="input-group">
+                <label for="event-date">Date:</label>
+                <input type="date" id="event-date">
+            </div>
+>
+            <div class="input-group">
+                <label for="event-time">Time:</label>
+                <input type="time" id="event-time">
+            </div>
+            
+            <div id="message-box" class="message-box"></div>
+
+           
+            <button id="start-button" class="button start-button">Start Countdown</button>
+        </div>
+   
+        <div id="countdown-display-section" class="section hidden">
+            <h1 id="timer-title"></h1>
+            <div class="countdown-display">
+                <div class="timer-unit">
+                    <span id="days">00</span>
+                    <span class="label">Days</span>
+                </div>
+               
+                <div class="timer-unit">
+                    <span id="hours">00</span>
+                    <span class="label">Hours</span>
+                </div>
+               
+                <div class="timer-unit">
+                    <span id="minutes">00</span>
+                    <span class="label">Minutes</span>
+                </div>
+                
+                <div class="timer-unit">
+                    <span id="seconds">00</span>
+                    <span class="label">Seconds</span>
+                </div>
+            </div>
+
+            <button id="reset-button" class="button reset-button">Reset</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

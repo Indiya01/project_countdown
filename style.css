@@ -1,0 +1,145 @@
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+        }
+        .container {
+            background-color:black; 
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            text-align: center;
+            max-width: 64rem; 
+            width: 100%;
+            background-image: url(close-up-hourglass-filled-with-sand.jpg);
+            background-position: center;
+            background-size: contain;
+        }
+        .section {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #818cf8; 
+            margin-bottom: 1rem;
+            transition: font-size 0.5s ease-in-out;
+        }
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .input-group label {
+            color: #94a3b8; 
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+       .input-group input {
+            width: 100%;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            background-color: #334155; 
+            color: #ffffff;
+            border: 1px solid #475569; 
+            font-size: 1rem;
+            transition: all 0.2s ease-in-out;
+        }
+        .input-group input:focus {
+            outline: none;
+            border-color: #6366f1;
+            box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.5);
+        }
+        .message-box {
+            padding: 0.75rem;
+            background-color: #991b1b; 
+            color: #ffffff;
+            border-radius: 0.5rem;
+            display: none;
+        }
+        .button {
+            width: 100%;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            color: #ffffff;
+            cursor: pointer;
+            border: none;
+            transition: background-color 0.2s ease-in-out;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .start-button {
+            background-color: seagreen;
+        }
+        
+        .start-button:hover {
+            background-color: green; 
+        }
+        .reset-button {
+            background-color:rgb(122, 42, 42); 
+            width: 50%;
+            margin-top: 2rem;
+            display: inline-block;
+        }
+
+        .reset-button:hover {
+            background-color: red;
+        }
+        .countdown-display {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 3rem; 
+        }
+        .timer-unit {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+            background-color: #334155;
+            border-radius: 0.5rem;
+            box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+            flex-grow: 1; 
+            flex-basis: 0; 
+            min-width: 6rem;
+        }
+
+        .timer-unit span {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #2dd4bf;
+            transition: font-size 0.5s ease-in-out;
+        }
+
+        .timer-unit .label {
+            font-size: 0.875rem;
+            color: #cbd5e1;
+            margin-top: 0.5rem;
+        }
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 3rem;
+            }
+            .countdown-display {
+                gap: 2rem;
+            }
+            .timer-unit span {
+                font-size: 3.75rem;
+            }
+            .timer-unit .label {
+                font-size: 1.125rem;
+            }
+        }
